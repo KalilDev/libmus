@@ -1,0 +1,5 @@
+add_executable(debug_fft src/main.c)
+target_include_directories(debug_fft PRIVATE include/)
+target_link_libraries(debug_fft PRIVATE m)
+target_compile_options(debug_fft PRIVATE -O0)
+target_link_libraries(debug_fft PRIVATE mus_flutter mus)

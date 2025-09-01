@@ -1,0 +1,5 @@
+add_executable(music src/main.c)
+target_include_directories(music PRIVATE include/)
+target_link_libraries(music PRIVATE m)
+target_compile_options(music PRIVATE -O0)
+target_link_libraries(music PRIVATE mus)

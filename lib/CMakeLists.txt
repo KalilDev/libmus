@@ -1,0 +1,2 @@
+add_subdirectory(libmus)
+add_subdirectory(libmus_flutter)
